@@ -1,7 +1,7 @@
 class Aqr < Formula
   desc "Archiver built around lossless recompression"
   homepage "https://lifthrasiir.github.io/aqueous/"
-  version "0.0.20261126"
+  version "0.0.20261202"
   license "MIT-0"
 
   livecheck do
@@ -11,17 +11,17 @@ class Aqr < Formula
 
   # The release's builds: on macOS aqr is taken out of Aqueous.app (universal, signed ad hoc).
   on_macos do
-    url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261126/aqr-20261126-mac.zip"
-    sha256 "da3fef88d23d8da50c342645750da5cf6c0e936af33bb5ee35f5c65abc178bd0"
+    url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261202/aqr-20261202-mac.zip"
+    sha256 "c45c6f527ebd8eba7beb6d33e5890b9ea1af96fcc471048e152c697eed070bac"
   end
   on_linux do
     on_intel do
-      url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261126/aqr-20261126-linux-x86_64.tar.xz"
-      sha256 "13cea9437e7671e49c5a4b2b49112f7266906983478c24b05a611ea610e7714d"
+      url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261202/aqr-20261202-linux-x86_64.tar.xz"
+      sha256 "c04f730a2808f1f27b77ea2b85a7da6a46565f3b0f8f756d08feeefb7d653e9c"
     end
     on_arm do
-      url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261126/aqr-20261126-linux-aarch64.tar.xz"
-      sha256 "08cb8da7c13306965b4419205ab4ca550f6b909888f836e8f032c72b90f7e6df"
+      url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261202/aqr-20261202-linux-aarch64.tar.xz"
+      sha256 "c363329af3c6e68d8d750fbb3c2729ef23a946603cd5af463822356237a97b18"
     end
   end
 

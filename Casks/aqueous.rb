@@ -1,9 +1,9 @@
 cask "aqueous" do
-  version "0.0.20261126"
-  sha256 "da3fef88d23d8da50c342645750da5cf6c0e936af33bb5ee35f5c65abc178bd0"
+  version "0.0.20261202"
+  sha256 "c45c6f527ebd8eba7beb6d33e5890b9ea1af96fcc471048e152c697eed070bac"
 
   # (the asset's name is not always of the version: update.sh writes it)
-  url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261126/aqr-20261126-mac.zip"
+  url "https://github.com/lifthrasiir/aqueous/releases/download/v0.0.20261202/aqr-20261202-mac.zip"
   name "Aqueous"
   desc "Archiver built around lossless recompression, with Finder's services"
   homepage "https://lifthrasiir.github.io/aqueous/"
